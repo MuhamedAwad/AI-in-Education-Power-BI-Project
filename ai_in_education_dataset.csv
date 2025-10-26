@@ -1,0 +1,501 @@
+Student_ID,Name,Gender,Age,Grade_Level,Country,AI_Course_Enrolled,AI_Tool_Usage_Hours_per_Week,Preferred_AI_Tool,Learning_Style,AI_Assessment_Score,Overall_Grade,Attendance_Rate,Satisfaction_with_AI_Tools,AI_Impact_on_Performance,Internet_Access,Device_Used,Hours_Spent_Studying_per_Week,Participation_in_AI_Projects,Future_Interest_in_AI_Career
+S0001,Student_1,Female,24,Postgraduate,UK,No,5,Grammarly,Reading/Writing,81.35,A,99.19,4,3.36,Average,Laptop,8.0,No,Moderate
+S0002,Student_2,Male,23,High School,Egypt,Yes,7,Grammarly,Kinesthetic,60.54,F,80.34,3,15.13,Good,Laptop,18.0,No,High
+S0003,Student_3,Male,15,Postgraduate,UK,Yes,16,Other,Visual,81.48,D,88.39,1,13.96,Poor,Desktop,4.0,No,Moderate
+S0004,Student_4,Male,21,High School,Australia,Yes,5,Other,Kinesthetic,60.66,C,96.15,5,-3.92,Poor,Tablet,21.0,No,High
+S0005,Student_5,Other,24,Undergraduate,USA,Yes,17,Khan Academy AI,Visual,,B,79.39,1,13.51,Good,Tablet,30.0,No,High
+S0006,Student_6,Other,24,High School,Canada,Yes,5,Khan Academy AI,Visual,91.78,C,83.88,5,18.12,Poor,Laptop,36.0,Yes,Moderate
+S0007,Student_7,Other,25,,Australia,Yes,10,Duolingo,Reading/Writing,60.28,B,63.52,5,-0.6,Average,Desktop,27.0,Yes,Low
+S0008,Student_8,Male,15,Undergraduate,UK,No,17,Khan Academy AI,Reading/Writing,91.44,F,67.96,4,14.64,Average,Desktop,5.0,Yes,Low
+S0009,Student_9,Female,16,Postgraduate,Canada,No,13,ChatGPT,Auditory,93.93,A,98.67,2,7.13,Poor,Laptop,31.0,Yes,Low
+S0010,Student_10,Male,25,High School,Canada,Yes,14,Other,Auditory,87.07,A,82.43,3,-2.1,Good,,2.0,Yes,High
+S0011,Student_11,Male,21,,USA,No,7,ChatGPT,Visual,71.76,A,88.5,1,17.38,Poor,Laptop,27.0,Yes,Moderate
+S0012,Student_12,Female,17,Postgraduate,USA,Yes,12,Duolingo,Visual,90.84,B,61.59,3,13.04,Poor,Desktop,15.0,Yes,Low
+S0013,Student_13,Male,22,Undergraduate,India,No,20,Khan Academy AI,Auditory,53.61,B,96.89,5,9.82,Good,Tablet,2.0,No,High
+S0014,Student_14,Male,17,High School,UK,No,5,Khan Academy AI,Auditory,84.3,F,72.2,1,3.15,Poor,Desktop,18.0,No,Low
+S0015,Student_15,Female,15,Postgraduate,Australia,Yes,5,ChatGPT,Reading/Writing,51.19,A,79.6,1,-0.03,Average,Smartphone,36.0,Yes,Low
+S0016,Student_16,Female,19,High School,Canada,Yes,20,Grammarly,Auditory,85.84,D,89.78,5,11.92,Good,Laptop,38.0,No,Moderate
+S0017,Student_17,Male,21,Undergraduate,USA,Yes,13,Khan Academy AI,Kinesthetic,51.89,B,60.73,3,3.14,Poor,Tablet,7.0,No,Moderate
+S0018,Student_18,Female,20,High School,Australia,Yes,12,Grammarly,Kinesthetic,53.66,B,87.37,1,14.47,Average,Tablet,16.0,No,Moderate
+S0019,Student_19,Other,18,High School,Australia,No,0,Khan Academy AI,Reading/Writing,58.9,C,74.22,3,3.15,Average,Desktop,36.0,No,Moderate
+S0020,Student_20,Male,22,High School,India,No,19,Grammarly,Reading/Writing,62.6,F,72.09,1,-2.55,Average,,9.0,No,Moderate
+S0021,Student_21,Other,20,Postgraduate,Egypt,No,6,Grammarly,Auditory,53.52,B,99.84,2,13.44,Average,Smartphone,20.0,No,High
+S0022,Student_22,Other,20,Postgraduate,USA,Yes,14,Other,Kinesthetic,91.08,C,99.14,4,16.75,Average,Laptop,37.0,Yes,Low
+S0023,Student_23,Female,21,Postgraduate,UK,Yes,18,Duolingo,Kinesthetic,95.55,B,71.04,5,4.39,Average,Smartphone,27.0,Yes,Low
+S0024,Student_24,Male,19,High School,Egypt,No,13,Other,Kinesthetic,70.38,D,62.48,4,0.52,Good,Desktop,29.0,No,Low
+S0025,Student_25,Other,21,Undergraduate,Egypt,Yes,12,Other,Auditory,72.56,D,70.31,3,6.77,Poor,Smartphone,6.0,No,High
+S0026,Student_26,Female,19,Undergraduate,USA,No,0,ChatGPT,Reading/Writing,70.22,C,75.49,4,7.11,Good,Tablet,33.0,Yes,Moderate
+S0027,Student_27,Male,16,,Egypt,Yes,6,Grammarly,Auditory,65.82,D,100.0,4,17.26,Good,,,Yes,High
+S0028,Student_28,Male,22,Undergraduate,Canada,Yes,6,ChatGPT,Auditory,69.48,C,99.61,4,-1.38,Average,Tablet,10.0,No,Low
+S0029,Student_29,Other,15,Undergraduate,USA,Yes,8,Grammarly,Visual,55.92,F,97.77,4,18.2,Average,Smartphone,24.0,No,High
+S0030,Student_30,Female,23,High School,USA,No,2,Other,Kinesthetic,50.29,B,97.96,5,6.37,Good,Tablet,35.0,Yes,Moderate
+S0031,Student_31,Other,15,Postgraduate,UK,No,18,Duolingo,Kinesthetic,86.01,B,69.02,2,4.68,Good,Desktop,11.0,No,Moderate
+S0032,Student_32,Other,20,High School,Australia,Yes,3,Other,Auditory,53.16,C,73.67,2,-1.59,Good,Desktop,,No,Moderate
+S0033,Student_33,Female,18,Undergraduate,India,No,17,Duolingo,Auditory,87.3,D,75.71,4,13.0,Good,Smartphone,35.0,Yes,Moderate
+S0034,Student_34,Other,25,Undergraduate,Egypt,Yes,5,Khan Academy AI,Kinesthetic,52.28,C,65.49,2,10.8,Poor,Tablet,28.0,Yes,High
+S0035,Student_35,Female,16,High School,India,No,11,Duolingo,Kinesthetic,92.41,A,89.2,2,19.39,Poor,Tablet,36.0,Yes,Moderate
+S0036,Student_36,Female,25,Undergraduate,USA,No,10,Duolingo,Kinesthetic,67.89,D,80.83,5,0.06,Average,Laptop,29.0,No,Low
+S0037,Student_37,Other,15,Undergraduate,UK,Yes,6,Khan Academy AI,Reading/Writing,75.14,C,87.12,4,-1.82,Poor,Tablet,3.0,Yes,Low
+S0038,Student_38,Female,15,Postgraduate,UK,Yes,14,Grammarly,Reading/Writing,64.49,F,94.91,3,12.31,Good,Tablet,1.0,No,Low
+S0039,Student_39,Other,18,High School,USA,No,3,Duolingo,Reading/Writing,84.29,F,87.46,4,-3.51,Average,Laptop,30.0,No,Low
+S0040,Student_40,Female,18,Postgraduate,Canada,No,8,ChatGPT,Kinesthetic,80.33,D,76.69,2,-1.59,Good,Smartphone,40.0,No,Low
+S0041,Student_41,Other,15,Undergraduate,Egypt,Yes,15,Khan Academy AI,Visual,64.08,F,82.92,3,16.29,Good,Laptop,19.0,No,Low
+S0042,Student_42,Male,24,High School,Canada,Yes,16,ChatGPT,Visual,96.33,C,77.06,2,6.46,Poor,Tablet,11.0,Yes,High
+S0043,Student_43,Male,17,Undergraduate,USA,No,20,Grammarly,Reading/Writing,,D,72.5,2,-0.72,Poor,Smartphone,1.0,No,High
+S0044,Student_44,Male,18,Postgraduate,Australia,Yes,10,Other,Auditory,91.11,C,84.21,1,3.59,Poor,Smartphone,4.0,Yes,High
+S0045,Student_45,Male,17,Postgraduate,India,No,19,Other,Reading/Writing,51.54,F,77.97,1,17.16,Good,Tablet,31.0,Yes,Moderate
+S0046,Student_46,Male,22,High School,USA,Yes,12,Grammarly,Auditory,57.82,A,65.27,1,10.09,Average,Tablet,18.0,No,Moderate
+S0047,Student_47,Male,25,Undergraduate,India,No,19,Other,Kinesthetic,60.99,B,86.1,2,14.74,Average,,39.0,No,Low
+S0048,Student_48,Male,16,Undergraduate,UK,No,12,Grammarly,Auditory,87.34,B,83.24,4,10.95,Good,Tablet,17.0,Yes,Moderate
+S0049,Student_49,Female,24,Postgraduate,USA,No,18,Duolingo,Visual,89.84,D,87.36,4,10.29,Average,Laptop,25.0,Yes,High
+S0050,Student_50,Female,18,High School,Canada,Yes,3,Grammarly,Visual,92.47,D,68.09,2,-0.75,Poor,Laptop,23.0,No,Low
+S0051,Student_51,Female,22,Postgraduate,India,Yes,11,Other,Kinesthetic,64.75,D,65.52,1,19.25,Average,Desktop,14.0,Yes,High
+S0052,Student_52,Male,19,Undergraduate,UK,No,11,ChatGPT,Kinesthetic,81.7,B,87.54,2,16.38,Poor,Desktop,38.0,No,Low
+S0053,Student_53,Male,20,Undergraduate,Canada,Yes,14,Khan Academy AI,Kinesthetic,64.9,F,,4,-2.84,Good,Smartphone,33.0,Yes,Moderate
+S0054,Student_54,Other,17,Undergraduate,India,Yes,19,ChatGPT,Auditory,94.35,D,96.38,4,16.42,Average,Tablet,19.0,No,Low
+S0055,Student_55,Female,24,Undergraduate,USA,No,5,ChatGPT,Visual,98.27,F,77.2,5,7.23,Poor,Laptop,3.0,Yes,High
+S0056,Student_56,Female,24,,Australia,Yes,9,Duolingo,Visual,93.36,D,96.36,4,19.89,Average,Laptop,11.0,No,Moderate
+S0057,Student_57,Male,16,,USA,No,19,Grammarly,Kinesthetic,82.4,C,90.8,5,9.79,Good,Laptop,,No,High
+S0058,Student_58,Other,17,Undergraduate,India,No,18,ChatGPT,Kinesthetic,97.87,C,86.25,2,15.92,Average,Laptop,37.0,Yes,Moderate
+S0059,Student_59,Male,19,Postgraduate,India,Yes,2,Grammarly,Auditory,50.56,A,,4,1.98,Average,Tablet,5.0,Yes,High
+S0060,Student_60,Female,16,Undergraduate,Australia,No,4,Khan Academy AI,Reading/Writing,93.74,F,66.32,5,13.25,Good,Laptop,20.0,No,High
+S0061,Student_61,Other,24,Postgraduate,India,Yes,10,Duolingo,Visual,57.07,A,62.71,4,13.4,Average,Smartphone,6.0,Yes,Low
+S0062,Student_62,Female,15,Undergraduate,Canada,Yes,3,Duolingo,Reading/Writing,52.09,B,81.32,5,1.17,Poor,,26.0,No,Moderate
+S0063,Student_63,Female,19,High School,Canada,Yes,7,Other,Auditory,78.64,B,88.78,4,3.18,Good,Tablet,8.0,No,High
+S0064,Student_64,Other,24,Undergraduate,India,No,9,ChatGPT,Reading/Writing,69.7,D,67.37,4,9.49,Poor,Tablet,9.0,Yes,Moderate
+S0065,Student_65,Other,25,,Australia,No,3,Other,Reading/Writing,77.38,D,93.58,3,17.3,Average,Laptop,36.0,Yes,Low
+S0066,Student_66,Other,21,Postgraduate,UK,Yes,5,Grammarly,Reading/Writing,54.26,B,65.82,2,9.79,Good,Smartphone,18.0,No,High
+S0067,Student_67,Male,21,High School,USA,No,11,Khan Academy AI,Visual,60.5,B,61.18,2,-1.28,Poor,Laptop,28.0,No,Low
+S0068,Student_68,Male,18,,Egypt,No,4,Khan Academy AI,Reading/Writing,87.07,A,72.75,4,9.34,Average,,14.0,Yes,Low
+S0069,Student_69,Male,16,Postgraduate,Canada,No,16,Grammarly,Visual,86.3,F,98.92,5,-4.87,Good,Laptop,40.0,No,Low
+S0070,Student_70,Male,24,High School,Egypt,Yes,12,Other,Visual,60.59,C,98.45,1,19.5,Poor,Laptop,33.0,Yes,High
+S0071,Student_71,Male,25,High School,India,Yes,13,ChatGPT,Auditory,95.28,A,72.13,5,-4.0,Average,Tablet,21.0,No,High
+S0072,Student_72,Other,18,Undergraduate,Egypt,Yes,19,Khan Academy AI,Reading/Writing,92.57,D,89.82,4,6.77,Poor,Laptop,22.0,No,Moderate
+S0073,Student_73,Other,16,Postgraduate,Egypt,No,4,Other,Auditory,57.12,C,92.87,2,14.22,Average,Desktop,17.0,No,Low
+S0074,Student_74,Male,19,Undergraduate,UK,No,18,Grammarly,Visual,59.2,F,85.47,5,-4.16,Average,Tablet,29.0,No,High
+S0075,Student_75,Female,25,Postgraduate,USA,Yes,12,ChatGPT,Auditory,80.84,A,89.53,3,8.28,Poor,,18.0,No,High
+S0076,Student_76,Female,24,Postgraduate,India,No,13,Grammarly,Visual,62.64,D,66.08,4,6.98,Average,Tablet,16.0,Yes,Moderate
+S0077,Student_77,Other,16,High School,Egypt,Yes,5,Other,Reading/Writing,55.73,A,67.52,5,14.95,Average,,21.0,Yes,Low
+S0078,Student_78,Female,24,Postgraduate,UK,Yes,15,ChatGPT,Kinesthetic,83.55,F,65.26,5,15.53,Average,Smartphone,22.0,No,High
+S0079,Student_79,Male,15,Undergraduate,Egypt,No,20,Other,Visual,,B,61.05,3,6.31,Poor,Tablet,14.0,Yes,Low
+S0080,Student_80,Male,20,,Canada,No,17,Other,Reading/Writing,52.72,B,99.44,1,1.01,Average,Desktop,30.0,Yes,Low
+S0081,Student_81,Female,23,Postgraduate,Egypt,No,20,Duolingo,Reading/Writing,87.55,D,84.68,1,8.96,Average,Desktop,39.0,No,Low
+S0082,Student_82,Male,21,Undergraduate,India,No,5,Duolingo,Visual,99.5,C,84.22,5,-4.69,Poor,Laptop,22.0,Yes,Low
+S0083,Student_83,Female,25,High School,Egypt,Yes,17,ChatGPT,Auditory,77.44,A,84.49,4,13.29,Good,Laptop,2.0,No,Moderate
+S0084,Student_84,Other,20,Postgraduate,USA,No,5,ChatGPT,Auditory,82.23,C,83.85,3,18.75,Good,Smartphone,9.0,Yes,Moderate
+S0085,Student_85,Female,16,High School,Egypt,Yes,15,Khan Academy AI,Auditory,53.66,A,69.24,1,-1.68,Good,Smartphone,1.0,Yes,Moderate
+S0086,Student_86,Male,23,Postgraduate,Canada,No,9,ChatGPT,Auditory,83.58,A,61.04,5,2.39,Poor,Desktop,39.0,No,Low
+S0087,Student_87,Other,25,Postgraduate,UK,No,4,ChatGPT,Visual,62.53,B,63.18,4,11.19,Average,Laptop,31.0,Yes,Low
+S0088,Student_88,Female,20,Postgraduate,USA,Yes,5,Khan Academy AI,Kinesthetic,59.87,F,91.19,1,-2.73,Poor,Smartphone,1.0,No,Moderate
+S0089,Student_89,Male,15,Postgraduate,UK,No,10,Grammarly,Kinesthetic,79.03,F,65.36,2,6.99,Good,Laptop,1.0,Yes,Moderate
+S0090,Student_90,Male,21,Postgraduate,USA,No,14,ChatGPT,Reading/Writing,97.58,C,93.85,5,2.62,Poor,Laptop,12.0,Yes,Moderate
+S0091,Student_91,Male,22,Postgraduate,Australia,No,19,Duolingo,Reading/Writing,67.86,F,78.75,3,12.58,Average,Laptop,27.0,Yes,Low
+S0092,Student_92,Female,16,Undergraduate,India,No,1,Khan Academy AI,Reading/Writing,83.56,F,85.98,4,16.45,Good,Tablet,36.0,No,Low
+S0093,Student_93,Other,21,Postgraduate,Australia,Yes,11,Other,Kinesthetic,61.73,C,,5,13.68,Average,Smartphone,32.0,Yes,High
+S0094,Student_94,Female,20,High School,India,Yes,0,ChatGPT,Visual,64.26,A,75.5,1,-4.39,Average,Desktop,26.0,Yes,High
+S0095,Student_95,Male,25,Undergraduate,UK,No,15,Duolingo,Visual,53.49,F,78.95,5,6.37,Average,Desktop,35.0,No,High
+S0096,Student_96,Female,22,Undergraduate,Egypt,No,4,Other,Kinesthetic,,C,66.55,5,14.3,Average,Smartphone,6.0,Yes,High
+S0097,Student_97,Other,17,Postgraduate,UK,No,6,ChatGPT,Visual,74.29,C,,1,16.85,Good,Tablet,5.0,Yes,Low
+S0098,Student_98,Female,21,Postgraduate,Canada,Yes,12,Other,Reading/Writing,66.42,C,76.34,2,5.13,Average,Smartphone,35.0,No,Low
+S0099,Student_99,Other,17,Undergraduate,Egypt,Yes,17,ChatGPT,Auditory,82.97,D,98.75,4,14.75,Average,,2.0,Yes,Low
+S0100,Student_100,Other,23,Postgraduate,Australia,Yes,16,Khan Academy AI,Visual,84.67,F,97.02,1,4.26,Poor,Tablet,29.0,No,High
+S0101,Student_101,Male,25,Postgraduate,UK,Yes,20,Other,Kinesthetic,57.62,C,98.01,5,6.61,Good,Smartphone,8.0,Yes,Moderate
+S0102,Student_102,Other,19,High School,USA,No,15,ChatGPT,Auditory,78.34,D,,5,10.84,Good,Smartphone,23.0,Yes,Low
+S0103,Student_103,Other,24,High School,Canada,No,13,Other,Visual,90.38,C,86.85,3,16.51,Average,,25.0,Yes,Low
+S0104,Student_104,Female,23,High School,Australia,No,15,Other,Visual,97.93,F,68.11,5,-3.23,Good,Tablet,39.0,No,Moderate
+S0105,Student_105,Male,22,Postgraduate,Egypt,No,13,ChatGPT,Reading/Writing,58.43,C,68.18,1,17.34,Good,Laptop,23.0,Yes,High
+S0106,Student_106,Female,22,Undergraduate,Australia,Yes,14,Other,Auditory,65.66,B,67.08,3,3.32,Average,Laptop,25.0,Yes,High
+S0107,Student_107,Male,21,Postgraduate,Canada,Yes,15,ChatGPT,Kinesthetic,89.28,A,98.19,5,-4.18,Poor,Laptop,12.0,No,Moderate
+S0108,Student_108,Female,24,High School,Australia,Yes,5,Other,Kinesthetic,85.61,B,77.57,1,5.65,Average,Laptop,1.0,No,Low
+S0109,Student_109,Female,19,High School,Canada,No,2,Duolingo,Auditory,82.04,C,84.68,4,1.74,Poor,Desktop,8.0,Yes,Low
+S0110,Student_110,Other,20,Postgraduate,Canada,No,18,Khan Academy AI,Kinesthetic,63.83,A,87.51,4,18.65,Good,Desktop,30.0,Yes,High
+S0111,Student_111,Other,18,Postgraduate,Australia,Yes,0,Duolingo,Visual,67.97,A,94.67,5,8.56,Poor,Laptop,24.0,Yes,Moderate
+S0112,Student_112,Male,16,High School,India,No,7,Grammarly,Reading/Writing,83.98,C,95.5,4,14.86,Average,Smartphone,13.0,No,Low
+S0113,Student_113,Female,19,Undergraduate,Egypt,Yes,9,Duolingo,Auditory,66.58,D,77.1,5,14.69,Poor,Smartphone,29.0,Yes,Low
+S0114,Student_114,Male,22,High School,Egypt,No,1,Grammarly,Reading/Writing,74.0,A,91.05,3,-2.98,Average,Tablet,,No,Moderate
+S0115,Student_115,Other,18,Postgraduate,USA,No,8,Other,Visual,72.27,B,84.32,4,17.02,Average,Smartphone,15.0,No,Moderate
+S0116,Student_116,Other,22,High School,India,Yes,7,Grammarly,Reading/Writing,88.74,C,92.97,3,13.39,Average,Desktop,2.0,No,High
+S0117,Student_117,Male,24,Undergraduate,Egypt,Yes,17,Duolingo,Reading/Writing,74.35,D,88.81,3,-3.63,Poor,Laptop,18.0,No,Moderate
+S0118,Student_118,Female,24,High School,India,Yes,9,ChatGPT,Visual,55.44,C,75.77,3,18.63,Good,,23.0,No,Moderate
+S0119,Student_119,Female,25,Postgraduate,UK,Yes,5,Khan Academy AI,Visual,82.28,D,97.57,2,11.87,Poor,Tablet,,Yes,Moderate
+S0120,Student_120,Male,21,High School,USA,No,14,Khan Academy AI,Reading/Writing,54.1,B,82.88,1,17.2,Average,Tablet,6.0,Yes,High
+S0121,Student_121,Other,20,Undergraduate,India,No,18,Khan Academy AI,Visual,64.03,D,81.45,5,-2.23,Average,Laptop,40.0,Yes,Low
+S0122,Student_122,Female,15,,UK,Yes,15,Duolingo,Visual,91.32,D,85.66,3,4.14,Poor,Laptop,20.0,Yes,Low
+S0123,Student_123,Other,22,Postgraduate,India,No,17,Other,Kinesthetic,94.56,C,88.16,5,10.48,Average,Laptop,15.0,Yes,Moderate
+S0124,Student_124,Female,20,Postgraduate,Canada,Yes,16,Duolingo,Visual,59.82,D,61.54,3,4.14,Average,Smartphone,15.0,No,Moderate
+S0125,Student_125,Male,17,Undergraduate,Egypt,Yes,3,ChatGPT,Kinesthetic,86.68,C,64.37,1,-0.62,Average,Desktop,32.0,No,Moderate
+S0126,Student_126,Male,22,Postgraduate,Canada,Yes,18,Grammarly,Reading/Writing,81.33,A,78.28,4,8.97,Average,Tablet,24.0,No,High
+S0127,Student_127,Male,18,High School,USA,No,3,Duolingo,Auditory,,F,,5,-3.32,Average,Desktop,3.0,No,Moderate
+S0128,Student_128,Other,20,Undergraduate,Australia,Yes,8,Khan Academy AI,Kinesthetic,,C,95.11,2,12.73,Poor,Smartphone,18.0,Yes,Low
+S0129,Student_129,Other,19,High School,Canada,No,17,Khan Academy AI,Reading/Writing,92.48,B,69.83,5,0.12,Poor,Laptop,32.0,No,Low
+S0130,Student_130,Other,20,Undergraduate,Australia,Yes,11,Grammarly,Kinesthetic,81.58,D,81.51,1,19.53,Poor,Smartphone,39.0,No,Moderate
+S0131,Student_131,Male,19,Undergraduate,UK,No,17,Other,Kinesthetic,90.63,D,99.35,3,0.97,Average,Desktop,14.0,Yes,High
+S0132,Student_132,Male,24,Postgraduate,Australia,No,1,Duolingo,Visual,78.95,F,61.57,5,-2.16,Good,Laptop,1.0,No,Low
+S0133,Student_133,Other,19,High School,Australia,Yes,14,ChatGPT,Visual,88.46,B,75.5,1,6.96,Good,Laptop,13.0,Yes,High
+S0134,Student_134,Other,23,Undergraduate,USA,No,17,Grammarly,Reading/Writing,60.64,A,90.61,3,18.48,Poor,Smartphone,26.0,No,Low
+S0135,Student_135,Male,15,Undergraduate,India,No,6,Khan Academy AI,Visual,51.83,D,,4,9.5,Average,Smartphone,8.0,No,Low
+S0136,Student_136,Female,23,Postgraduate,Canada,Yes,13,Duolingo,Visual,63.03,C,67.59,1,18.98,Good,Desktop,18.0,Yes,Moderate
+S0137,Student_137,Male,18,Postgraduate,Egypt,Yes,3,Khan Academy AI,Auditory,94.7,D,77.58,2,0.24,Poor,Desktop,37.0,No,Low
+S0138,Student_138,Other,16,High School,Egypt,Yes,20,Grammarly,Visual,76.98,D,95.38,5,13.63,Good,Smartphone,,No,Moderate
+S0139,Student_139,Other,18,Postgraduate,Australia,No,7,Duolingo,Auditory,82.7,D,90.95,1,0.64,Poor,Smartphone,32.0,Yes,Low
+S0140,Student_140,Male,21,Undergraduate,USA,Yes,9,Grammarly,Kinesthetic,57.43,B,71.44,3,3.82,Good,Smartphone,11.0,Yes,Moderate
+S0141,Student_141,Female,22,Postgraduate,India,Yes,1,Grammarly,Visual,69.62,D,66.66,3,1.68,Average,,36.0,No,Low
+S0142,Student_142,Female,23,Undergraduate,Egypt,Yes,14,ChatGPT,Kinesthetic,94.57,C,71.78,2,12.01,Good,Tablet,13.0,No,High
+S0143,Student_143,Male,18,Undergraduate,USA,No,8,Duolingo,Visual,79.48,B,96.76,5,1.93,Poor,Tablet,37.0,Yes,Low
+S0144,Student_144,Other,22,High School,USA,No,11,ChatGPT,Auditory,,A,87.6,3,-3.42,Average,Smartphone,,No,High
+S0145,Student_145,Female,25,High School,Egypt,No,2,Other,Visual,,A,96.15,3,3.63,Good,Smartphone,37.0,Yes,Low
+S0146,Student_146,Male,22,Postgraduate,Canada,No,14,Grammarly,Kinesthetic,75.06,A,78.54,3,7.16,Poor,Smartphone,12.0,No,Low
+S0147,Student_147,Female,22,Undergraduate,Canada,Yes,3,Other,Kinesthetic,54.53,A,85.84,1,8.17,Average,Desktop,5.0,Yes,Low
+S0148,Student_148,Other,15,Undergraduate,India,Yes,7,Duolingo,Kinesthetic,68.19,C,63.62,1,-1.93,Good,Tablet,38.0,No,High
+S0149,Student_149,Male,16,Undergraduate,India,No,6,Grammarly,Auditory,,C,80.03,5,12.75,Poor,Smartphone,9.0,Yes,Low
+S0150,Student_150,Male,19,Undergraduate,Egypt,No,18,Duolingo,Reading/Writing,61.94,D,67.19,2,11.96,Average,Smartphone,5.0,No,High
+S0151,Student_151,Other,18,High School,Australia,No,11,Grammarly,Kinesthetic,98.2,C,83.42,5,8.32,Average,Tablet,9.0,Yes,Moderate
+S0152,Student_152,Female,21,Postgraduate,Canada,No,19,ChatGPT,Kinesthetic,99.09,B,95.77,2,2.31,Good,Tablet,17.0,No,Moderate
+S0153,Student_153,Female,18,High School,Egypt,Yes,20,Grammarly,Auditory,84.21,A,81.86,4,10.52,Average,Laptop,37.0,Yes,Low
+S0154,Student_154,Female,19,High School,India,Yes,13,Grammarly,Reading/Writing,87.86,F,75.72,3,15.0,Average,Desktop,15.0,No,Moderate
+S0155,Student_155,Male,25,Undergraduate,India,Yes,5,Duolingo,Auditory,57.02,A,72.94,2,18.63,Average,Tablet,34.0,No,Low
+S0156,Student_156,Male,24,High School,Canada,Yes,19,Khan Academy AI,Kinesthetic,57.96,F,61.0,3,15.22,Poor,Tablet,,No,Low
+S0157,Student_157,Female,20,Postgraduate,India,No,4,Khan Academy AI,Reading/Writing,78.32,B,78.15,2,18.52,Good,Tablet,,Yes,Moderate
+S0158,Student_158,Female,22,High School,UK,Yes,6,Khan Academy AI,Reading/Writing,78.29,A,95.86,4,-3.36,Good,Desktop,2.0,Yes,Moderate
+S0159,Student_159,Male,23,High School,USA,No,6,Other,Reading/Writing,93.61,C,95.83,2,17.3,Poor,Tablet,35.0,No,Low
+S0160,Student_160,Male,23,Postgraduate,Egypt,Yes,1,Duolingo,Auditory,57.31,A,95.3,5,6.45,Poor,Smartphone,40.0,No,Low
+S0161,Student_161,Male,20,High School,Canada,No,18,Other,Auditory,86.6,A,63.61,1,-3.0,Average,Laptop,17.0,No,Low
+S0162,Student_162,Female,21,High School,Canada,No,11,Grammarly,Visual,96.96,A,72.96,3,17.45,Good,Tablet,36.0,Yes,Moderate
+S0163,Student_163,Male,23,Postgraduate,India,No,17,Other,Kinesthetic,52.02,B,85.94,1,2.21,Poor,Laptop,30.0,Yes,Moderate
+S0164,Student_164,Other,20,High School,UK,No,8,Other,Reading/Writing,88.07,C,88.46,2,18.92,Poor,Tablet,1.0,No,High
+S0165,Student_165,Other,20,Postgraduate,UK,No,19,ChatGPT,Kinesthetic,61.59,D,66.56,5,-2.27,Average,Laptop,28.0,Yes,Low
+S0166,Student_166,Male,22,High School,Canada,No,17,Grammarly,Auditory,63.22,C,89.33,2,1.9,Poor,Laptop,4.0,Yes,High
+S0167,Student_167,Male,19,High School,Australia,Yes,5,Grammarly,Visual,61.7,B,63.65,4,12.43,Average,Desktop,21.0,Yes,Low
+S0168,Student_168,Other,19,High School,UK,Yes,10,Khan Academy AI,Visual,83.43,D,88.25,4,7.41,Average,Tablet,28.0,No,Moderate
+S0169,Student_169,Male,19,High School,Australia,Yes,9,Grammarly,Visual,75.89,A,85.36,4,16.87,Poor,Smartphone,27.0,Yes,High
+S0170,Student_170,Male,18,Undergraduate,Canada,No,9,Duolingo,Visual,89.57,A,63.41,2,8.02,Average,Desktop,18.0,Yes,Low
+S0171,Student_171,Other,16,High School,USA,No,18,Khan Academy AI,Kinesthetic,69.4,D,88.29,4,10.68,Average,Smartphone,8.0,No,Moderate
+S0172,Student_172,Female,18,High School,Australia,No,8,Grammarly,Auditory,95.9,A,89.07,2,2.33,Average,Laptop,34.0,No,Low
+S0173,Student_173,Female,20,Postgraduate,Canada,Yes,16,Duolingo,Reading/Writing,94.08,B,99.01,2,19.24,Average,Tablet,,Yes,Low
+S0174,Student_174,Other,16,High School,Australia,No,3,ChatGPT,Reading/Writing,52.0,B,84.48,5,8.54,Average,Smartphone,32.0,No,Low
+S0175,Student_175,Other,23,High School,Canada,Yes,4,Other,Visual,82.43,C,66.4,3,-1.7,Good,Desktop,24.0,No,Moderate
+S0176,Student_176,Male,17,,USA,Yes,13,Other,Kinesthetic,55.16,A,82.01,1,3.67,Good,Desktop,34.0,Yes,High
+S0177,Student_177,Male,18,,Egypt,No,1,Other,Reading/Writing,98.42,F,61.76,3,6.1,Poor,Smartphone,3.0,Yes,High
+S0178,Student_178,Female,18,Postgraduate,Australia,No,8,Other,Kinesthetic,81.68,B,66.84,1,11.12,Good,Smartphone,15.0,Yes,Low
+S0179,Student_179,Female,22,Undergraduate,UK,No,20,Duolingo,Auditory,63.67,B,73.41,1,2.29,Average,Desktop,4.0,No,High
+S0180,Student_180,Female,19,Postgraduate,Canada,Yes,4,ChatGPT,Reading/Writing,87.1,A,94.85,2,-3.43,Good,Desktop,18.0,Yes,High
+S0181,Student_181,Other,24,Undergraduate,USA,No,4,ChatGPT,Auditory,78.93,F,94.51,4,16.79,Poor,Desktop,27.0,No,High
+S0182,Student_182,Other,23,Postgraduate,India,No,7,ChatGPT,Visual,78.51,D,66.48,4,0.81,Good,Smartphone,35.0,Yes,Low
+S0183,Student_183,Other,24,Undergraduate,Australia,No,4,Khan Academy AI,Reading/Writing,68.83,B,65.78,4,18.69,Good,Tablet,29.0,Yes,Low
+S0184,Student_184,Male,19,High School,Australia,Yes,10,ChatGPT,Reading/Writing,68.93,F,90.77,3,11.12,Average,Smartphone,21.0,No,High
+S0185,Student_185,Female,16,Undergraduate,Egypt,No,7,Duolingo,Reading/Writing,79.38,B,62.05,4,5.29,Poor,Smartphone,1.0,Yes,Low
+S0186,Student_186,Female,18,Postgraduate,Australia,Yes,12,Grammarly,Auditory,94.91,F,72.32,5,3.57,Average,Laptop,26.0,No,Moderate
+S0187,Student_187,Other,19,High School,India,No,15,Khan Academy AI,Kinesthetic,53.89,A,89.21,2,11.15,Good,Laptop,,Yes,Low
+S0188,Student_188,Male,18,Postgraduate,Egypt,Yes,4,Other,Auditory,62.58,D,98.44,4,3.16,Average,Smartphone,22.0,No,Low
+S0189,Student_189,Male,20,Postgraduate,India,No,18,Grammarly,Visual,98.63,A,71.55,4,9.83,Average,Laptop,6.0,No,High
+S0190,Student_190,Female,17,Undergraduate,USA,No,20,ChatGPT,Reading/Writing,61.14,D,67.23,4,12.42,Good,Tablet,37.0,Yes,Low
+S0191,Student_191,Female,19,Undergraduate,UK,Yes,8,Other,Reading/Writing,70.29,B,95.94,3,16.05,Good,Desktop,2.0,Yes,Moderate
+S0192,Student_192,Male,15,Postgraduate,USA,No,20,Other,Visual,90.86,B,98.42,2,6.13,Good,Tablet,15.0,Yes,Low
+S0193,Student_193,Male,23,High School,Egypt,Yes,13,ChatGPT,Visual,67.25,F,60.14,5,2.6,Poor,Laptop,28.0,Yes,Low
+S0194,Student_194,Other,17,Undergraduate,USA,Yes,12,ChatGPT,Kinesthetic,89.63,F,90.62,4,-1.7,Average,Laptop,5.0,No,High
+S0195,Student_195,Female,19,Undergraduate,India,No,14,Khan Academy AI,Auditory,94.36,A,60.49,1,14.73,Average,Laptop,,Yes,Low
+S0196,Student_196,Other,15,Postgraduate,Canada,Yes,2,ChatGPT,Reading/Writing,50.33,D,79.91,3,-0.71,Average,Desktop,13.0,Yes,High
+S0197,Student_197,Female,15,Undergraduate,Egypt,No,20,ChatGPT,Reading/Writing,94.1,D,79.95,4,1.5,Average,Tablet,11.0,No,High
+S0198,Student_198,Male,23,Postgraduate,India,No,2,Duolingo,Auditory,71.99,C,92.3,4,7.11,Good,Laptop,22.0,No,Low
+S0199,Student_199,Other,19,High School,India,No,12,Grammarly,Kinesthetic,61.5,A,84.32,3,19.27,Good,Desktop,20.0,Yes,Moderate
+S0200,Student_200,Other,17,High School,USA,Yes,16,ChatGPT,Auditory,75.73,C,79.74,5,14.24,Good,Desktop,5.0,Yes,Moderate
+S0201,Student_201,Other,25,Undergraduate,UK,No,8,Khan Academy AI,Auditory,64.04,B,68.67,1,-3.82,Good,Laptop,7.0,Yes,Low
+S0202,Student_202,Other,22,High School,Australia,Yes,11,Khan Academy AI,Visual,57.51,B,86.38,1,3.83,Poor,Laptop,2.0,Yes,Moderate
+S0203,Student_203,Other,16,High School,Egypt,Yes,14,Duolingo,Auditory,57.87,A,78.15,5,6.4,Average,Tablet,31.0,No,Moderate
+S0204,Student_204,Male,15,Undergraduate,India,No,15,Grammarly,Auditory,80.1,D,77.68,3,-0.84,Good,Smartphone,28.0,Yes,High
+S0205,Student_205,Female,24,Undergraduate,Egypt,Yes,10,Grammarly,Reading/Writing,90.85,F,84.05,4,18.1,Poor,Laptop,2.0,No,High
+S0206,Student_206,Male,19,High School,Egypt,Yes,18,Other,Kinesthetic,83.06,B,60.26,5,12.8,Poor,,38.0,No,Moderate
+S0207,Student_207,Female,22,Postgraduate,USA,No,0,Khan Academy AI,Auditory,70.73,C,95.29,3,2.13,Average,Tablet,22.0,No,Low
+S0208,Student_208,Male,22,Undergraduate,Australia,Yes,2,Duolingo,Auditory,66.51,A,71.12,3,19.33,Good,Tablet,17.0,No,Low
+S0209,Student_209,Female,22,Undergraduate,India,No,14,Khan Academy AI,Reading/Writing,55.67,D,85.15,3,15.98,Poor,Tablet,,No,Moderate
+S0210,Student_210,Other,20,Undergraduate,Canada,No,20,Duolingo,Visual,83.76,C,92.8,3,12.32,Good,Laptop,7.0,No,Moderate
+S0211,Student_211,Male,17,High School,Egypt,Yes,11,Grammarly,Visual,73.95,B,68.31,1,11.66,Average,Desktop,31.0,Yes,Low
+S0212,Student_212,Other,15,Postgraduate,Canada,Yes,2,Khan Academy AI,Kinesthetic,79.54,B,67.39,3,-1.16,Poor,Tablet,16.0,Yes,Low
+S0213,Student_213,Female,19,Postgraduate,Australia,No,17,Duolingo,Reading/Writing,82.36,F,62.2,5,0.95,Poor,Laptop,22.0,Yes,Moderate
+S0214,Student_214,Female,22,Undergraduate,Egypt,Yes,12,Other,Reading/Writing,70.54,C,73.96,4,-3.97,Average,Smartphone,4.0,Yes,Low
+S0215,Student_215,Other,16,Postgraduate,India,Yes,6,Khan Academy AI,Visual,62.18,D,65.81,4,2.92,Average,Smartphone,22.0,No,Low
+S0216,Student_216,Other,16,Postgraduate,UK,Yes,13,Grammarly,Reading/Writing,56.39,D,61.3,2,-1.84,Average,Smartphone,34.0,No,Moderate
+S0217,Student_217,Female,21,High School,Australia,No,6,Khan Academy AI,Auditory,79.62,A,83.12,5,1.51,Good,Smartphone,16.0,No,High
+S0218,Student_218,Other,22,Undergraduate,Canada,No,15,Other,Kinesthetic,56.74,D,84.13,2,-0.39,Poor,Desktop,5.0,Yes,Moderate
+S0219,Student_219,Male,16,High School,Australia,Yes,8,Grammarly,Auditory,75.63,B,73.24,5,9.06,Poor,,,Yes,Moderate
+S0220,Student_220,Male,24,,USA,Yes,10,Khan Academy AI,Kinesthetic,,C,,3,-4.13,Good,Tablet,40.0,Yes,High
+S0221,Student_221,Other,25,Undergraduate,USA,Yes,9,Grammarly,Reading/Writing,57.34,D,64.36,2,2.92,Good,Desktop,29.0,Yes,High
+S0222,Student_222,Female,25,Undergraduate,USA,Yes,10,ChatGPT,Kinesthetic,58.32,B,99.75,3,3.6,Poor,Laptop,7.0,No,Moderate
+S0223,Student_223,Female,15,High School,USA,No,17,ChatGPT,Reading/Writing,,F,66.45,5,4.32,Poor,Laptop,29.0,Yes,Low
+S0224,Student_224,Other,17,Undergraduate,UK,Yes,18,Khan Academy AI,Reading/Writing,75.83,D,71.38,1,8.5,Average,Smartphone,38.0,Yes,Moderate
+S0225,Student_225,Male,17,Undergraduate,Egypt,No,4,Duolingo,Kinesthetic,70.27,A,86.44,1,-0.94,Poor,Desktop,8.0,No,High
+S0226,Student_226,Female,24,Undergraduate,Canada,No,18,Other,Reading/Writing,98.46,B,87.99,1,2.54,Poor,Desktop,6.0,Yes,Moderate
+S0227,Student_227,Female,19,High School,Australia,Yes,15,Khan Academy AI,Auditory,81.88,A,82.89,1,18.01,Poor,Desktop,4.0,No,Moderate
+S0228,Student_228,Other,16,Postgraduate,Australia,No,10,Duolingo,Auditory,93.93,C,82.49,4,5.11,Good,Laptop,3.0,No,High
+S0229,Student_229,Male,18,High School,Australia,No,1,ChatGPT,Reading/Writing,86.4,A,98.65,1,7.49,Poor,Laptop,25.0,No,Low
+S0230,Student_230,Other,16,Postgraduate,UK,No,1,Grammarly,Auditory,91.07,C,89.97,5,-1.37,Good,Smartphone,21.0,Yes,Low
+S0231,Student_231,Male,23,High School,India,Yes,3,Other,Visual,97.36,B,74.41,1,6.45,Good,Desktop,5.0,Yes,High
+S0232,Student_232,Male,21,High School,India,Yes,20,Khan Academy AI,Kinesthetic,60.83,C,61.43,4,3.01,Poor,Desktop,9.0,Yes,Moderate
+S0233,Student_233,Female,24,Postgraduate,USA,No,14,Khan Academy AI,Visual,80.33,D,90.74,3,-4.89,Good,Laptop,4.0,Yes,Moderate
+S0234,Student_234,Other,24,Postgraduate,UK,Yes,0,ChatGPT,Reading/Writing,73.57,B,72.91,2,13.46,Average,Tablet,29.0,Yes,Moderate
+S0235,Student_235,Male,24,Undergraduate,India,No,3,Duolingo,Kinesthetic,74.08,F,95.9,3,19.39,Average,Tablet,4.0,No,Moderate
+S0236,Student_236,Male,18,Undergraduate,India,Yes,5,Grammarly,Kinesthetic,60.97,D,92.81,3,3.28,Poor,Smartphone,20.0,Yes,High
+S0237,Student_237,Other,23,Undergraduate,UK,No,14,ChatGPT,Kinesthetic,70.54,A,90.34,2,12.64,Good,Smartphone,40.0,Yes,High
+S0238,Student_238,Male,21,High School,Australia,No,14,Grammarly,Visual,57.14,B,93.73,1,6.85,Average,Laptop,28.0,No,Low
+S0239,Student_239,Female,22,High School,USA,No,0,Grammarly,Reading/Writing,79.13,D,62.6,1,2.25,Good,Smartphone,5.0,No,Low
+S0240,Student_240,Female,22,Undergraduate,India,Yes,13,Khan Academy AI,Reading/Writing,88.37,B,78.83,5,18.6,Good,Tablet,7.0,Yes,High
+S0241,Student_241,Female,19,Undergraduate,Egypt,Yes,6,Other,Kinesthetic,81.16,A,64.88,1,19.52,Poor,Laptop,4.0,Yes,Low
+S0242,Student_242,Female,24,Postgraduate,India,No,4,Other,Kinesthetic,75.54,D,94.38,1,9.34,Average,Desktop,36.0,Yes,High
+S0243,Student_243,Female,21,Postgraduate,Australia,No,20,Khan Academy AI,Kinesthetic,58.39,C,,5,-1.32,Good,Tablet,4.0,Yes,Moderate
+S0244,Student_244,Other,19,Postgraduate,India,No,9,Khan Academy AI,Auditory,84.28,C,76.55,2,9.13,Average,Tablet,19.0,Yes,Moderate
+S0245,Student_245,Male,24,Postgraduate,Egypt,No,5,Grammarly,Kinesthetic,96.12,C,68.39,5,17.67,Average,Desktop,25.0,Yes,Low
+S0246,Student_246,Other,24,Undergraduate,USA,Yes,8,ChatGPT,Auditory,,C,68.36,1,6.05,Average,Laptop,,Yes,Moderate
+S0247,Student_247,Male,15,Undergraduate,USA,No,2,Grammarly,Kinesthetic,53.44,C,62.33,1,12.23,Poor,Desktop,7.0,Yes,Moderate
+S0248,Student_248,Female,24,Undergraduate,India,Yes,20,Khan Academy AI,Kinesthetic,68.91,B,82.85,1,13.29,Good,Tablet,40.0,Yes,Moderate
+S0249,Student_249,Other,16,High School,India,No,11,Grammarly,Visual,,C,99.17,5,17.5,Average,Smartphone,27.0,No,Low
+S0250,Student_250,Male,18,Undergraduate,India,Yes,8,Khan Academy AI,Reading/Writing,50.83,F,81.16,2,-1.51,Poor,Laptop,15.0,No,Low
+S0251,Student_251,Male,25,High School,Egypt,No,2,Khan Academy AI,Reading/Writing,76.14,C,63.51,4,8.77,Poor,Tablet,39.0,Yes,High
+S0252,Student_252,Other,18,High School,Canada,Yes,11,ChatGPT,Kinesthetic,95.47,F,88.96,5,2.7,Poor,Desktop,40.0,Yes,Low
+S0253,Student_253,Male,19,Postgraduate,India,No,20,Duolingo,Visual,84.22,A,84.19,2,5.04,Poor,Tablet,1.0,Yes,Low
+S0254,Student_254,Female,25,Undergraduate,Canada,No,5,Duolingo,Reading/Writing,91.33,C,91.53,1,16.02,Average,Smartphone,30.0,Yes,Low
+S0255,Student_255,Other,16,Postgraduate,India,No,1,ChatGPT,Kinesthetic,80.28,C,88.27,2,6.15,Poor,Laptop,25.0,No,High
+S0256,Student_256,Other,17,Undergraduate,UK,Yes,12,Duolingo,Auditory,58.87,F,77.08,3,-2.69,Poor,Desktop,30.0,No,Moderate
+S0257,Student_257,Male,18,,Australia,Yes,20,Other,Auditory,95.08,C,93.91,3,-3.62,Good,Tablet,28.0,Yes,High
+S0258,Student_258,Male,17,Postgraduate,Canada,Yes,9,Grammarly,Visual,79.99,C,,4,11.03,Poor,Laptop,40.0,No,Moderate
+S0259,Student_259,Male,23,Postgraduate,Egypt,No,7,Grammarly,Reading/Writing,93.89,D,83.01,1,9.59,Average,Desktop,40.0,No,Low
+S0260,Student_260,Other,16,Postgraduate,Egypt,Yes,13,Other,Auditory,76.57,C,84.93,4,0.55,Poor,Tablet,7.0,No,High
+S0261,Student_261,Other,17,Undergraduate,UK,No,20,Khan Academy AI,Auditory,87.62,D,97.08,3,18.39,Average,Tablet,22.0,Yes,High
+S0262,Student_262,Other,15,Undergraduate,USA,Yes,2,Duolingo,Auditory,,F,84.57,4,1.95,Poor,Tablet,,No,High
+S0263,Student_263,Female,21,High School,USA,No,3,Khan Academy AI,Kinesthetic,82.97,D,79.86,3,-4.44,Poor,Desktop,30.0,No,High
+S0264,Student_264,Male,22,Postgraduate,Canada,Yes,0,Grammarly,Kinesthetic,95.1,B,89.17,3,8.46,Poor,Desktop,34.0,No,Moderate
+S0265,Student_265,Other,24,Postgraduate,Canada,No,6,Duolingo,Auditory,76.96,D,79.91,2,6.14,Good,Tablet,22.0,No,Low
+S0266,Student_266,Other,22,High School,UK,No,15,Khan Academy AI,Reading/Writing,50.06,B,92.32,1,11.79,Average,Laptop,38.0,No,High
+S0267,Student_267,Female,19,High School,India,No,2,ChatGPT,Visual,96.89,A,95.35,3,-2.82,Good,Laptop,13.0,No,Low
+S0268,Student_268,Other,15,Postgraduate,UK,No,4,ChatGPT,Auditory,83.93,F,69.31,1,7.79,Poor,Laptop,7.0,No,Moderate
+S0269,Student_269,Female,18,High School,Egypt,Yes,18,Grammarly,Kinesthetic,71.57,F,71.62,4,-0.14,Average,Desktop,,Yes,Moderate
+S0270,Student_270,Male,19,Undergraduate,Egypt,Yes,7,ChatGPT,Visual,71.03,A,67.74,4,2.94,Poor,Desktop,1.0,No,Moderate
+S0271,Student_271,Other,19,High School,Australia,Yes,16,Grammarly,Auditory,93.74,D,64.73,3,10.13,Good,Laptop,39.0,No,Moderate
+S0272,Student_272,Male,22,Postgraduate,Australia,Yes,14,Other,Auditory,84.88,D,78.6,1,18.59,Poor,Tablet,5.0,Yes,Low
+S0273,Student_273,Female,16,Undergraduate,USA,No,0,ChatGPT,Reading/Writing,71.45,A,91.87,3,17.71,Poor,Desktop,38.0,No,High
+S0274,Student_274,Other,25,Undergraduate,Canada,No,0,ChatGPT,Kinesthetic,96.92,B,89.5,3,4.03,Average,Laptop,13.0,Yes,High
+S0275,Student_275,Male,18,High School,India,Yes,10,Other,Visual,74.11,C,68.29,2,-1.3,Poor,Laptop,37.0,Yes,Low
+S0276,Student_276,Male,19,Undergraduate,UK,Yes,3,Other,Auditory,88.43,B,84.61,4,16.35,Average,Desktop,9.0,No,Moderate
+S0277,Student_277,Male,25,High School,Canada,Yes,13,Grammarly,Visual,67.53,A,76.59,1,4.24,Poor,Smartphone,33.0,No,Low
+S0278,Student_278,Female,24,Postgraduate,UK,Yes,4,Other,Kinesthetic,90.23,D,61.82,4,4.32,Good,Smartphone,17.0,Yes,Moderate
+S0279,Student_279,Male,25,High School,UK,No,15,Other,Reading/Writing,95.39,A,73.99,2,2.12,Good,Desktop,23.0,No,Moderate
+S0280,Student_280,Female,18,Undergraduate,USA,No,2,Khan Academy AI,Reading/Writing,91.86,F,92.24,5,3.78,Poor,Laptop,27.0,Yes,Moderate
+S0281,Student_281,Other,21,Undergraduate,UK,Yes,7,Duolingo,Reading/Writing,78.81,A,68.49,4,19.44,Good,Smartphone,31.0,No,Low
+S0282,Student_282,Male,16,Undergraduate,Canada,No,12,Khan Academy AI,Kinesthetic,71.27,A,85.62,2,16.86,Good,Smartphone,40.0,No,Moderate
+S0283,Student_283,Female,23,Postgraduate,India,No,2,Khan Academy AI,Reading/Writing,62.73,A,87.6,4,-2.81,Poor,Smartphone,29.0,Yes,Low
+S0284,Student_284,Male,18,Postgraduate,UK,No,3,Duolingo,Kinesthetic,88.29,A,70.18,1,13.2,Poor,Smartphone,12.0,No,Moderate
+S0285,Student_285,Female,25,Undergraduate,Australia,No,3,ChatGPT,Kinesthetic,95.5,A,62.71,2,6.11,Average,Tablet,16.0,No,Moderate
+S0286,Student_286,Other,17,High School,USA,No,10,Grammarly,Auditory,54.19,D,72.01,5,19.81,Poor,Tablet,9.0,Yes,High
+S0287,Student_287,Other,19,High School,UK,Yes,11,Other,Auditory,79.91,B,82.0,4,15.09,Poor,Smartphone,3.0,No,High
+S0288,Student_288,Male,17,High School,India,Yes,9,Duolingo,Reading/Writing,77.19,C,90.68,2,2.22,Average,Smartphone,4.0,No,Low
+S0289,Student_289,Female,16,Undergraduate,UK,No,4,Duolingo,Reading/Writing,62.89,D,64.55,5,15.14,Good,Tablet,9.0,No,High
+S0290,Student_290,Male,15,Postgraduate,Egypt,Yes,12,Other,Reading/Writing,50.27,C,73.33,1,19.26,Poor,Smartphone,20.0,Yes,High
+S0291,Student_291,Male,17,High School,Canada,Yes,4,Duolingo,Auditory,87.18,A,75.84,4,5.6,Poor,Desktop,38.0,Yes,High
+S0292,Student_292,Other,19,Undergraduate,India,Yes,20,Khan Academy AI,Reading/Writing,50.36,B,82.76,3,17.41,Poor,Laptop,28.0,Yes,Low
+S0293,Student_293,Female,24,Undergraduate,Canada,Yes,4,Grammarly,Kinesthetic,76.13,D,98.4,1,-1.51,Average,Tablet,33.0,Yes,Low
+S0294,Student_294,Male,24,Undergraduate,UK,Yes,2,ChatGPT,Kinesthetic,75.99,A,93.28,1,9.68,Average,Smartphone,23.0,Yes,Moderate
+S0295,Student_295,Other,19,High School,USA,No,16,Grammarly,Auditory,68.75,F,67.76,1,-2.85,Poor,Desktop,20.0,Yes,High
+S0296,Student_296,Female,22,Postgraduate,Australia,No,18,Duolingo,Auditory,60.27,D,93.35,1,0.19,Poor,Smartphone,38.0,No,Moderate
+S0297,Student_297,Female,16,High School,India,No,0,Duolingo,Visual,90.21,F,96.89,5,6.87,Poor,Tablet,35.0,No,High
+S0298,Student_298,Male,22,Undergraduate,Australia,Yes,19,ChatGPT,Kinesthetic,70.44,F,79.16,3,16.69,Poor,Laptop,10.0,No,Moderate
+S0299,Student_299,Male,19,High School,UK,No,20,ChatGPT,Visual,55.33,C,78.98,4,19.67,Poor,Smartphone,10.0,No,High
+S0300,Student_300,Other,21,Postgraduate,Canada,Yes,5,ChatGPT,Auditory,71.3,D,61.42,1,-3.35,Poor,Desktop,31.0,Yes,High
+S0301,Student_301,Other,19,Undergraduate,USA,Yes,14,Other,Kinesthetic,79.27,B,65.43,4,19.0,Average,Smartphone,20.0,Yes,Moderate
+S0302,Student_302,Female,23,Postgraduate,Canada,No,11,Khan Academy AI,Reading/Writing,63.07,D,66.22,2,13.9,Average,Smartphone,39.0,No,Low
+S0303,Student_303,Other,23,High School,Australia,No,6,Duolingo,Kinesthetic,76.81,F,78.42,1,-2.79,Average,,22.0,No,Moderate
+S0304,Student_304,Female,22,Undergraduate,India,Yes,20,ChatGPT,Auditory,78.23,F,94.61,1,5.24,Poor,Desktop,19.0,No,High
+S0305,Student_305,Male,22,Undergraduate,Canada,Yes,4,Grammarly,Visual,80.59,D,95.84,4,17.86,Poor,Tablet,24.0,No,High
+S0306,Student_306,Male,16,High School,India,Yes,13,Khan Academy AI,Reading/Writing,,A,78.5,3,5.36,Average,Laptop,1.0,No,Moderate
+S0307,Student_307,Male,24,High School,Australia,No,19,Other,Auditory,69.87,D,92.57,2,8.9,Good,Tablet,34.0,Yes,Low
+S0308,Student_308,Other,15,High School,Canada,No,14,Duolingo,Reading/Writing,60.18,C,97.11,3,12.76,Good,Laptop,38.0,Yes,Moderate
+S0309,Student_309,Other,21,High School,Australia,No,6,ChatGPT,Kinesthetic,77.61,D,62.24,4,13.88,Average,Tablet,10.0,No,High
+S0310,Student_310,Other,20,High School,Egypt,Yes,2,Khan Academy AI,Auditory,77.88,F,80.84,5,-1.58,Average,Smartphone,4.0,Yes,Low
+S0311,Student_311,Other,24,High School,Egypt,No,3,Duolingo,Auditory,58.94,A,82.6,1,-0.35,Poor,Smartphone,16.0,Yes,Low
+S0312,Student_312,Male,19,High School,Canada,Yes,4,Other,Visual,77.95,B,87.13,5,4.54,Good,Laptop,33.0,No,Low
+S0313,Student_313,Male,15,Postgraduate,Canada,No,3,Grammarly,Visual,74.19,C,,4,8.85,Average,Desktop,36.0,No,High
+S0314,Student_314,Male,16,High School,India,No,18,Khan Academy AI,Reading/Writing,99.43,A,60.75,4,-3.94,Average,Tablet,4.0,No,Moderate
+S0315,Student_315,Other,18,Undergraduate,UK,No,12,Grammarly,Visual,78.88,B,83.1,4,15.66,Good,Laptop,28.0,Yes,Moderate
+S0316,Student_316,Other,25,Postgraduate,India,No,11,Grammarly,Reading/Writing,88.71,B,73.27,4,15.86,Good,,23.0,No,Low
+S0317,Student_317,Female,24,Undergraduate,USA,Yes,13,Grammarly,Visual,,A,96.65,1,2.6,Good,Smartphone,13.0,No,Moderate
+S0318,Student_318,Female,24,Postgraduate,India,Yes,10,ChatGPT,Auditory,56.9,D,91.83,5,8.98,Average,Desktop,13.0,No,Moderate
+S0319,Student_319,Male,15,Postgraduate,Egypt,Yes,4,ChatGPT,Reading/Writing,93.19,C,62.65,2,6.59,Poor,Laptop,13.0,Yes,High
+S0320,Student_320,Other,25,High School,UK,Yes,7,Duolingo,Visual,55.95,F,65.97,1,-4.33,Poor,Laptop,5.0,Yes,Low
+S0321,Student_321,Other,19,Postgraduate,Australia,No,8,Grammarly,Kinesthetic,61.49,C,93.63,4,-4.94,Poor,Desktop,22.0,Yes,Moderate
+S0322,Student_322,Other,24,High School,Egypt,Yes,20,Other,Kinesthetic,89.16,C,73.57,4,1.57,Poor,Smartphone,13.0,Yes,High
+S0323,Student_323,Other,15,High School,USA,No,2,Duolingo,Visual,97.46,D,75.01,1,18.9,Poor,,31.0,No,Moderate
+S0324,Student_324,Other,17,Postgraduate,Australia,Yes,7,ChatGPT,Reading/Writing,55.01,D,81.37,5,15.86,Poor,Desktop,30.0,Yes,High
+S0325,Student_325,Male,22,Postgraduate,Canada,No,17,Khan Academy AI,Auditory,75.42,C,66.64,5,6.81,Good,,,Yes,High
+S0326,Student_326,Other,23,Undergraduate,Egypt,Yes,19,ChatGPT,Kinesthetic,89.3,D,84.23,3,11.35,Average,Desktop,22.0,No,High
+S0327,Student_327,Male,25,Undergraduate,Canada,No,19,Khan Academy AI,Kinesthetic,90.04,D,67.5,3,17.32,Poor,Laptop,38.0,Yes,Moderate
+S0328,Student_328,Other,22,Postgraduate,Australia,No,19,Other,Reading/Writing,80.7,C,64.67,3,5.43,Good,Laptop,37.0,Yes,High
+S0329,Student_329,Other,19,Undergraduate,Egypt,No,9,Duolingo,Visual,84.23,A,91.29,4,7.3,Poor,Tablet,22.0,Yes,Moderate
+S0330,Student_330,Other,17,High School,UK,No,0,Khan Academy AI,Kinesthetic,52.6,D,72.33,1,12.2,Poor,Smartphone,,No,Moderate
+S0331,Student_331,Other,24,High School,India,Yes,9,Grammarly,Kinesthetic,69.46,C,94.31,1,1.12,Poor,Tablet,20.0,No,Moderate
+S0332,Student_332,Male,21,High School,India,Yes,6,ChatGPT,Auditory,81.79,C,88.39,3,-2.02,Good,Laptop,27.0,No,High
+S0333,Student_333,Other,25,Postgraduate,USA,No,16,Grammarly,Kinesthetic,90.22,D,70.86,5,1.93,Average,Smartphone,22.0,Yes,Low
+S0334,Student_334,Male,22,Undergraduate,USA,Yes,19,Duolingo,Reading/Writing,91.16,C,63.47,3,19.86,Good,Laptop,11.0,Yes,High
+S0335,Student_335,Other,16,Postgraduate,UK,No,16,Other,Reading/Writing,73.58,C,95.08,1,-3.33,Poor,Tablet,7.0,No,High
+S0336,Student_336,Other,22,Postgraduate,Canada,No,6,Khan Academy AI,Reading/Writing,80.01,F,74.86,4,13.64,Poor,Smartphone,30.0,Yes,Moderate
+S0337,Student_337,Male,20,High School,Canada,Yes,12,Other,Kinesthetic,54.41,F,93.18,3,9.53,Poor,Tablet,3.0,No,Low
+S0338,Student_338,Other,21,Postgraduate,India,No,9,Duolingo,Visual,63.15,C,72.11,2,9.14,Good,Desktop,32.0,Yes,Moderate
+S0339,Student_339,Female,20,High School,India,Yes,20,Grammarly,Reading/Writing,68.54,F,81.0,2,16.71,Poor,Desktop,15.0,Yes,High
+S0340,Student_340,Male,20,Undergraduate,UK,Yes,1,Grammarly,Visual,80.45,F,67.0,5,10.7,Poor,Desktop,1.0,Yes,Low
+S0341,Student_341,Other,25,Undergraduate,India,No,7,Grammarly,Kinesthetic,86.22,C,74.97,1,6.9,Average,Smartphone,15.0,Yes,High
+S0342,Student_342,Male,16,Undergraduate,USA,Yes,15,Other,Kinesthetic,96.53,D,,4,12.36,Average,Desktop,15.0,Yes,Low
+S0343,Student_343,Male,17,High School,Australia,Yes,12,ChatGPT,Auditory,70.03,F,68.08,2,-2.01,Poor,Smartphone,30.0,No,High
+S0344,Student_344,Male,20,Undergraduate,Egypt,No,3,Duolingo,Reading/Writing,82.81,B,63.7,3,7.81,Poor,Smartphone,40.0,Yes,Low
+S0345,Student_345,Male,21,High School,UK,Yes,7,Duolingo,Auditory,64.32,B,80.24,4,9.38,Good,Smartphone,14.0,No,Moderate
+S0346,Student_346,Other,22,High School,Canada,No,15,Duolingo,Kinesthetic,98.18,C,91.96,1,16.13,Poor,Tablet,16.0,Yes,Moderate
+S0347,Student_347,Other,19,Undergraduate,Egypt,No,20,Other,Kinesthetic,52.87,B,96.2,3,-0.93,Good,Tablet,31.0,No,Low
+S0348,Student_348,Male,25,,India,Yes,19,ChatGPT,Visual,88.68,C,66.16,4,-3.54,Average,Desktop,22.0,Yes,Low
+S0349,Student_349,Female,21,Undergraduate,Egypt,No,2,Other,Auditory,58.76,D,73.6,1,2.99,Average,Smartphone,25.0,Yes,Moderate
+S0350,Student_350,Female,23,Postgraduate,UK,No,16,Duolingo,Auditory,74.72,B,79.34,4,16.96,Good,Smartphone,14.0,Yes,Moderate
+S0351,Student_351,Other,15,,Egypt,No,0,Other,Auditory,50.54,C,94.96,2,-1.61,Good,Smartphone,26.0,No,Low
+S0352,Student_352,Female,22,Postgraduate,Canada,Yes,11,ChatGPT,Reading/Writing,92.53,F,72.41,2,-0.92,Average,Smartphone,12.0,No,High
+S0353,Student_353,Other,16,Postgraduate,Egypt,Yes,10,Grammarly,Visual,96.54,A,73.09,1,1.82,Poor,Laptop,1.0,No,Low
+S0354,Student_354,Male,20,Postgraduate,Australia,No,4,ChatGPT,Kinesthetic,75.91,A,90.78,2,5.49,Good,Tablet,24.0,No,Moderate
+S0355,Student_355,Other,19,High School,India,No,12,ChatGPT,Reading/Writing,59.74,B,63.93,1,17.8,Poor,Smartphone,1.0,No,Moderate
+S0356,Student_356,Male,20,High School,Egypt,No,18,ChatGPT,Kinesthetic,89.2,A,99.29,5,3.9,Average,Desktop,5.0,Yes,Low
+S0357,Student_357,Other,16,High School,Egypt,Yes,13,Khan Academy AI,Reading/Writing,75.53,A,80.65,2,2.25,Poor,Tablet,23.0,Yes,Low
+S0358,Student_358,Male,21,Undergraduate,Egypt,Yes,11,Grammarly,Kinesthetic,84.92,F,99.71,4,8.24,Average,Laptop,2.0,No,Moderate
+S0359,Student_359,Male,23,Postgraduate,USA,Yes,17,Other,Auditory,80.76,A,,4,18.41,Poor,Smartphone,,No,Moderate
+S0360,Student_360,Female,15,Undergraduate,Canada,Yes,5,ChatGPT,Kinesthetic,83.7,F,61.46,1,7.85,Good,Desktop,8.0,No,Low
+S0361,Student_361,Other,25,High School,Australia,Yes,15,Duolingo,Kinesthetic,67.99,B,75.5,5,14.16,Poor,Laptop,10.0,No,Moderate
+S0362,Student_362,Male,23,Postgraduate,Egypt,Yes,2,Grammarly,Visual,82.75,B,,3,-0.42,Good,Laptop,19.0,Yes,High
+S0363,Student_363,Female,22,Undergraduate,Egypt,Yes,0,Khan Academy AI,Visual,98.78,D,64.63,4,-2.64,Poor,Desktop,29.0,No,High
+S0364,Student_364,Female,21,Postgraduate,India,Yes,18,Other,Kinesthetic,54.34,F,72.44,5,13.82,Poor,Tablet,13.0,Yes,Moderate
+S0365,Student_365,Female,15,Postgraduate,Egypt,Yes,2,ChatGPT,Kinesthetic,63.8,F,61.76,4,8.59,Good,Tablet,38.0,Yes,High
+S0366,Student_366,Female,18,Undergraduate,India,No,0,Duolingo,Reading/Writing,69.97,F,93.92,1,16.81,Average,Tablet,24.0,Yes,High
+S0367,Student_367,Male,23,Postgraduate,UK,Yes,8,Duolingo,Visual,83.48,C,94.88,1,15.67,Good,Smartphone,3.0,Yes,Moderate
+S0368,Student_368,Other,20,Undergraduate,India,Yes,6,Other,Kinesthetic,70.27,C,73.33,3,12.12,Poor,Smartphone,2.0,No,Low
+S0369,Student_369,Male,24,Undergraduate,India,Yes,1,Duolingo,Reading/Writing,60.02,C,95.57,1,2.53,Average,Smartphone,13.0,Yes,High
+S0370,Student_370,Other,22,Undergraduate,Australia,Yes,1,Other,Visual,50.77,A,64.12,3,12.14,Poor,Tablet,13.0,Yes,Low
+S0371,Student_371,Female,25,Postgraduate,USA,No,12,ChatGPT,Kinesthetic,85.18,C,90.65,1,12.21,Good,Tablet,19.0,Yes,Low
+S0372,Student_372,Other,22,Undergraduate,Egypt,Yes,16,Khan Academy AI,Kinesthetic,95.96,A,89.82,4,-2.6,Poor,Tablet,12.0,Yes,Low
+S0373,Student_373,Other,15,High School,USA,Yes,9,Duolingo,Kinesthetic,77.48,B,60.9,1,9.5,Average,Tablet,15.0,Yes,High
+S0374,Student_374,Other,18,High School,Australia,Yes,20,Khan Academy AI,Reading/Writing,,F,,2,15.58,Average,Tablet,17.0,Yes,Moderate
+S0375,Student_375,Female,19,Undergraduate,USA,Yes,16,ChatGPT,Kinesthetic,77.96,B,85.55,5,-4.68,Good,Desktop,12.0,No,Low
+S0376,Student_376,Male,23,High School,USA,Yes,13,ChatGPT,Kinesthetic,79.15,B,68.39,4,7.95,Good,Tablet,22.0,No,High
+S0377,Student_377,Female,17,High School,UK,No,13,Duolingo,Reading/Writing,67.37,B,68.02,5,4.33,Good,Desktop,36.0,Yes,Low
+S0378,Student_378,Male,19,High School,USA,No,12,Duolingo,Kinesthetic,,C,71.46,2,7.12,Average,Desktop,16.0,No,Low
+S0379,Student_379,Male,22,Undergraduate,Egypt,No,2,Other,Kinesthetic,61.31,C,81.29,5,3.51,Poor,Laptop,12.0,No,Moderate
+S0380,Student_380,Other,22,High School,Canada,No,20,ChatGPT,Reading/Writing,98.15,B,90.91,2,17.77,Average,Laptop,13.0,No,High
+S0381,Student_381,Other,16,Undergraduate,Egypt,Yes,17,ChatGPT,Kinesthetic,72.74,A,86.84,1,-2.44,Poor,Smartphone,2.0,Yes,Moderate
+S0382,Student_382,Male,15,High School,Australia,Yes,17,Khan Academy AI,Reading/Writing,70.2,B,70.91,1,-1.14,Average,Laptop,12.0,Yes,Low
+S0383,Student_383,Male,25,Postgraduate,Australia,Yes,19,Khan Academy AI,Auditory,50.23,C,66.3,2,0.53,Good,Smartphone,17.0,No,Low
+S0384,Student_384,Female,24,High School,Egypt,Yes,4,Other,Visual,58.75,C,64.58,4,-0.29,Good,Desktop,7.0,No,Low
+S0385,Student_385,Female,18,Postgraduate,USA,Yes,8,Other,Visual,75.31,F,98.33,1,17.43,Good,Laptop,2.0,Yes,High
+S0386,Student_386,Male,17,Postgraduate,USA,Yes,2,Other,Auditory,77.93,D,82.39,4,10.34,Poor,Laptop,9.0,Yes,Low
+S0387,Student_387,Male,19,Undergraduate,UK,Yes,9,Grammarly,Visual,75.16,F,64.1,5,15.79,Poor,Tablet,25.0,No,Low
+S0388,Student_388,Female,23,Undergraduate,UK,Yes,2,Khan Academy AI,Visual,67.0,A,81.7,1,8.14,Poor,Smartphone,8.0,Yes,Moderate
+S0389,Student_389,Other,15,Undergraduate,India,Yes,16,Duolingo,Auditory,55.85,D,81.97,2,8.3,Poor,Desktop,22.0,No,High
+S0390,Student_390,Other,23,Undergraduate,India,Yes,6,Duolingo,Reading/Writing,,A,70.84,2,8.78,Poor,Tablet,14.0,Yes,High
+S0391,Student_391,Other,21,Postgraduate,UK,Yes,4,ChatGPT,Reading/Writing,62.88,F,97.73,1,13.91,Good,Desktop,20.0,Yes,High
+S0392,Student_392,Female,16,Postgraduate,UK,Yes,17,Duolingo,Kinesthetic,76.9,B,92.16,2,-2.15,Good,Smartphone,30.0,Yes,Low
+S0393,Student_393,Male,18,,Australia,No,10,Khan Academy AI,Visual,,D,82.96,1,6.51,Good,Tablet,16.0,No,Low
+S0394,Student_394,Female,16,Postgraduate,Canada,No,12,Khan Academy AI,Visual,62.51,F,66.85,3,-3.09,Good,Laptop,24.0,No,High
+S0395,Student_395,Male,22,Undergraduate,Canada,Yes,18,Duolingo,Reading/Writing,72.14,B,72.46,1,15.47,Good,Smartphone,24.0,No,High
+S0396,Student_396,Male,16,High School,Egypt,Yes,20,Grammarly,Visual,68.85,F,95.69,4,18.09,Poor,Laptop,11.0,Yes,Low
+S0397,Student_397,Female,25,Undergraduate,Egypt,Yes,20,Other,Kinesthetic,74.18,C,81.62,5,6.99,Poor,Laptop,34.0,No,Moderate
+S0398,Student_398,Female,17,High School,India,No,20,Khan Academy AI,Auditory,62.16,F,62.03,2,2.79,Poor,Tablet,40.0,No,Moderate
+S0399,Student_399,Female,22,High School,Egypt,Yes,2,ChatGPT,Auditory,66.98,A,61.16,5,4.06,Poor,Desktop,28.0,No,Low
+S0400,Student_400,Female,19,High School,India,No,9,Duolingo,Kinesthetic,88.78,D,96.13,1,15.43,Average,Tablet,5.0,No,Low
+S0401,Student_401,Female,23,Postgraduate,UK,No,13,Grammarly,Kinesthetic,84.08,D,,1,17.24,Poor,Tablet,8.0,No,Moderate
+S0402,Student_402,Male,19,Undergraduate,UK,Yes,7,Grammarly,Kinesthetic,94.83,F,75.34,1,9.94,Good,Desktop,10.0,Yes,Moderate
+S0403,Student_403,Female,21,Postgraduate,India,Yes,1,Grammarly,Visual,93.1,F,63.44,4,14.09,Good,Laptop,9.0,Yes,Low
+S0404,Student_404,Other,22,Undergraduate,UK,No,7,Khan Academy AI,Kinesthetic,74.1,D,75.68,5,3.55,Average,Smartphone,13.0,No,Moderate
+S0405,Student_405,Other,22,High School,Australia,No,2,Grammarly,Auditory,62.89,D,88.19,5,12.75,Good,Laptop,13.0,No,Moderate
+S0406,Student_406,Male,18,,UK,No,13,Other,Kinesthetic,69.13,A,95.65,2,-4.28,Average,Desktop,35.0,No,Low
+S0407,Student_407,Male,22,Undergraduate,UK,Yes,3,Other,Reading/Writing,89.43,C,85.18,1,15.36,Average,Desktop,25.0,No,Low
+S0408,Student_408,Female,23,Undergraduate,UK,Yes,14,Khan Academy AI,Kinesthetic,61.02,B,87.6,2,0.56,Poor,Laptop,24.0,No,Low
+S0409,Student_409,Female,17,Undergraduate,Egypt,No,19,Other,Kinesthetic,85.06,C,77.83,4,16.42,Average,Desktop,21.0,Yes,Moderate
+S0410,Student_410,Female,21,High School,UK,Yes,19,Grammarly,Visual,90.01,B,74.22,3,-1.44,Average,Tablet,39.0,Yes,Moderate
+S0411,Student_411,Other,18,Undergraduate,Canada,Yes,1,Grammarly,Auditory,70.62,D,73.29,4,0.66,Good,Laptop,28.0,No,Low
+S0412,Student_412,Other,24,High School,Australia,No,9,Khan Academy AI,Auditory,67.65,A,67.93,3,-1.87,Average,Tablet,16.0,Yes,Low
+S0413,Student_413,Other,23,Undergraduate,Egypt,No,5,Khan Academy AI,Reading/Writing,76.78,D,90.34,1,-1.74,Poor,Desktop,3.0,No,Low
+S0414,Student_414,Male,17,Undergraduate,UK,Yes,3,Grammarly,Kinesthetic,85.04,F,92.37,5,-3.03,Poor,Tablet,40.0,No,Low
+S0415,Student_415,Male,16,Undergraduate,USA,No,0,Khan Academy AI,Reading/Writing,63.17,F,,5,12.27,Good,Smartphone,38.0,No,Low
+S0416,Student_416,Male,19,Postgraduate,Egypt,Yes,4,Khan Academy AI,Visual,64.36,D,96.91,2,14.6,Good,Smartphone,13.0,Yes,High
+S0417,Student_417,Male,21,Undergraduate,Canada,No,0,ChatGPT,Kinesthetic,69.95,C,90.58,3,-3.06,Average,Desktop,35.0,No,Low
+S0418,Student_418,Female,20,High School,Australia,Yes,5,Duolingo,Visual,87.44,A,82.71,2,14.37,Good,Desktop,19.0,No,Low
+S0419,Student_419,Other,23,High School,Egypt,Yes,15,Other,Reading/Writing,67.1,C,63.72,1,13.93,Good,Tablet,10.0,No,Low
+S0420,Student_420,Male,19,Postgraduate,Australia,No,11,Duolingo,Reading/Writing,77.73,D,92.09,5,-3.94,Good,Smartphone,21.0,Yes,Low
+S0421,Student_421,Female,15,High School,Egypt,Yes,16,Duolingo,Auditory,58.92,A,,2,-2.3,Good,Smartphone,16.0,No,Moderate
+S0422,Student_422,Female,19,Postgraduate,UK,Yes,16,Duolingo,Visual,65.69,B,63.89,3,14.83,Poor,Desktop,4.0,No,Moderate
+S0423,Student_423,Male,19,Undergraduate,UK,No,8,Grammarly,Kinesthetic,60.93,C,72.42,1,7.84,Poor,Smartphone,18.0,No,Moderate
+S0424,Student_424,Other,24,Postgraduate,Egypt,No,5,ChatGPT,Kinesthetic,78.69,D,85.78,1,-3.52,Poor,Tablet,9.0,Yes,Low
+S0425,Student_425,Female,24,,Canada,No,11,Khan Academy AI,Auditory,59.14,C,90.66,3,-2.03,Poor,Tablet,33.0,Yes,Low
+S0426,Student_426,Male,25,Undergraduate,Canada,No,4,ChatGPT,Kinesthetic,87.31,B,78.82,2,1.33,Good,Tablet,38.0,No,Low
+S0427,Student_427,Female,22,Undergraduate,UK,No,8,Khan Academy AI,Kinesthetic,96.51,B,97.9,4,-3.34,Poor,Desktop,32.0,Yes,Moderate
+S0428,Student_428,Male,17,High School,Canada,No,3,Duolingo,Visual,59.51,C,65.75,2,11.69,Average,Tablet,14.0,Yes,High
+S0429,Student_429,Other,22,Undergraduate,UK,Yes,0,Khan Academy AI,Kinesthetic,86.86,D,95.83,3,13.86,Poor,Desktop,6.0,No,High
+S0430,Student_430,Other,23,Postgraduate,India,No,10,Duolingo,Visual,61.74,D,70.32,5,14.56,Good,Smartphone,31.0,No,Low
+S0431,Student_431,Male,22,Postgraduate,Australia,Yes,13,Duolingo,Auditory,62.1,C,74.54,2,18.0,Good,Tablet,40.0,Yes,Moderate
+S0432,Student_432,Female,20,Undergraduate,Egypt,Yes,8,ChatGPT,Reading/Writing,63.27,A,67.33,4,0.14,Poor,Laptop,5.0,Yes,Low
+S0433,Student_433,Male,20,Undergraduate,USA,No,16,Other,Visual,61.46,B,96.69,2,17.53,Good,Tablet,11.0,Yes,Moderate
+S0434,Student_434,Other,23,Postgraduate,India,No,2,Grammarly,Reading/Writing,91.75,C,73.21,5,-0.38,Poor,Smartphone,33.0,No,Moderate
+S0435,Student_435,Female,23,High School,India,No,8,ChatGPT,Kinesthetic,91.82,C,94.43,1,3.79,Poor,Desktop,25.0,No,Moderate
+S0436,Student_436,Male,21,Undergraduate,UK,Yes,18,ChatGPT,Visual,67.8,F,72.99,2,-2.73,Good,Desktop,33.0,Yes,High
+S0437,Student_437,Male,22,Postgraduate,Egypt,Yes,20,ChatGPT,Visual,88.95,C,79.5,1,16.15,Poor,Smartphone,24.0,No,Low
+S0438,Student_438,Other,20,Postgraduate,India,No,2,Grammarly,Auditory,55.99,B,,5,18.55,Average,Smartphone,32.0,No,High
+S0439,Student_439,Female,18,Postgraduate,India,Yes,15,ChatGPT,Auditory,53.92,B,64.52,4,18.72,Poor,Desktop,34.0,Yes,Moderate
+S0440,Student_440,Other,18,Postgraduate,USA,No,14,Grammarly,Visual,97.79,C,79.15,2,3.7,Good,Smartphone,30.0,Yes,Low
+S0441,Student_441,Other,24,Postgraduate,Canada,No,16,Duolingo,Reading/Writing,74.63,D,93.83,1,-0.99,Good,Smartphone,12.0,No,High
+S0442,Student_442,Other,21,Postgraduate,Egypt,No,11,Grammarly,Visual,50.33,C,71.29,4,7.52,Good,Desktop,21.0,No,High
+S0443,Student_443,Female,18,Undergraduate,USA,Yes,1,Other,Auditory,92.85,A,,1,13.21,Good,,24.0,Yes,High
+S0444,Student_444,Other,21,Undergraduate,Egypt,No,15,Khan Academy AI,Reading/Writing,97.9,C,82.99,1,1.05,Good,Smartphone,34.0,Yes,High
+S0445,Student_445,Other,15,Undergraduate,USA,Yes,18,Grammarly,Visual,92.4,B,80.32,1,9.26,Poor,Laptop,31.0,No,Low
+S0446,Student_446,Female,20,Undergraduate,India,Yes,5,Duolingo,Reading/Writing,68.56,A,76.23,2,-2.52,Average,Smartphone,32.0,No,Moderate
+S0447,Student_447,Other,22,Undergraduate,Australia,No,11,Duolingo,Kinesthetic,65.77,B,88.57,1,9.45,Poor,Laptop,31.0,Yes,High
+S0448,Student_448,Female,21,High School,Canada,No,5,Other,Reading/Writing,94.91,D,64.28,5,-4.65,Poor,Smartphone,18.0,Yes,High
+S0449,Student_449,Other,21,High School,Australia,No,8,Duolingo,Kinesthetic,94.05,D,82.25,3,0.42,Good,Smartphone,38.0,No,Low
+S0450,Student_450,Female,25,Postgraduate,Australia,No,3,Duolingo,Reading/Writing,78.73,A,62.84,4,-0.21,Average,Laptop,26.0,No,Moderate
+S0451,Student_451,Other,25,Undergraduate,Canada,No,18,Grammarly,Auditory,63.74,B,72.08,4,2.05,Poor,Smartphone,38.0,No,Low
+S0452,Student_452,Other,17,High School,UK,Yes,3,Other,Reading/Writing,59.14,F,78.44,2,17.54,Average,Laptop,3.0,No,High
+S0453,Student_453,Female,22,High School,Australia,No,7,Grammarly,Kinesthetic,88.21,F,83.62,2,8.43,Average,Tablet,14.0,Yes,Moderate
+S0454,Student_454,Male,15,High School,UK,No,16,Other,Visual,75.56,D,69.54,2,19.34,Poor,Desktop,15.0,Yes,Moderate
+S0455,Student_455,Male,17,Postgraduate,India,No,0,ChatGPT,Kinesthetic,69.89,C,69.75,3,-2.53,Poor,Laptop,13.0,No,Moderate
+S0456,Student_456,Female,23,High School,Australia,Yes,1,ChatGPT,Kinesthetic,87.51,F,66.36,5,0.35,Good,Desktop,29.0,Yes,Moderate
+S0457,Student_457,Other,24,Postgraduate,USA,No,0,ChatGPT,Reading/Writing,56.41,B,79.29,4,7.6,Good,Laptop,16.0,Yes,Moderate
+S0458,Student_458,Female,20,Postgraduate,India,No,7,Other,Kinesthetic,76.29,D,62.64,4,12.69,Poor,Laptop,26.0,No,High
+S0459,Student_459,Female,16,Postgraduate,India,Yes,1,Khan Academy AI,Reading/Writing,71.16,A,68.33,2,4.16,Good,Desktop,14.0,Yes,Moderate
+S0460,Student_460,Male,22,High School,Egypt,No,15,Grammarly,Visual,96.98,D,87.76,2,9.73,Good,Laptop,20.0,No,High
+S0461,Student_461,Male,16,Undergraduate,Australia,Yes,11,Grammarly,Kinesthetic,51.63,A,77.25,5,5.99,Average,Smartphone,28.0,Yes,Low
+S0462,Student_462,Male,23,Postgraduate,Australia,No,12,Grammarly,Auditory,67.36,D,99.21,1,18.94,Good,Desktop,25.0,Yes,High
+S0463,Student_463,Male,22,High School,UK,No,4,Grammarly,Auditory,93.02,B,82.69,5,-0.48,Poor,Tablet,37.0,Yes,Moderate
+S0464,Student_464,Male,15,Undergraduate,Australia,Yes,5,Khan Academy AI,Reading/Writing,88.8,D,73.69,2,3.87,Average,Desktop,11.0,No,High
+S0465,Student_465,Female,17,High School,UK,No,1,Duolingo,Kinesthetic,72.86,A,87.77,4,4.49,Average,Smartphone,24.0,Yes,Moderate
+S0466,Student_466,Male,21,Postgraduate,Australia,No,17,Other,Auditory,56.02,F,66.92,5,0.36,Poor,Tablet,17.0,No,High
+S0467,Student_467,Male,25,Postgraduate,Australia,Yes,20,Other,Auditory,75.91,B,86.78,1,0.69,Average,Laptop,36.0,Yes,Moderate
+S0468,Student_468,Other,17,Postgraduate,Canada,Yes,13,Khan Academy AI,Reading/Writing,65.78,B,89.57,3,-2.18,Average,Desktop,6.0,No,High
+S0469,Student_469,Other,16,High School,Canada,Yes,7,Duolingo,Kinesthetic,50.42,F,88.48,3,19.62,Average,Laptop,9.0,No,High
+S0470,Student_470,Male,22,Undergraduate,Australia,No,10,ChatGPT,Auditory,83.71,B,93.47,4,-1.91,Good,Tablet,6.0,No,Moderate
+S0471,Student_471,Female,19,Undergraduate,Australia,No,7,ChatGPT,Kinesthetic,68.97,C,64.57,1,-2.24,Poor,Tablet,19.0,Yes,High
+S0472,Student_472,Female,20,Postgraduate,Australia,No,13,Other,Reading/Writing,55.04,B,83.84,5,-1.6,Poor,Desktop,29.0,Yes,Moderate
+S0473,Student_473,Female,24,High School,Australia,No,10,Grammarly,Kinesthetic,68.08,D,73.02,2,14.06,Poor,Tablet,34.0,Yes,High
+S0474,Student_474,Male,21,Undergraduate,USA,Yes,8,Khan Academy AI,Visual,93.09,B,63.91,2,12.62,Good,Tablet,23.0,Yes,Moderate
+S0475,Student_475,Female,25,High School,India,Yes,2,Other,Auditory,59.36,C,77.81,1,8.93,Poor,Laptop,15.0,Yes,High
+S0476,Student_476,Other,16,Postgraduate,USA,No,18,Khan Academy AI,Visual,63.14,D,72.32,5,-3.98,Poor,,38.0,No,Moderate
+S0477,Student_477,Female,20,Undergraduate,Australia,No,11,Khan Academy AI,Kinesthetic,63.47,C,76.23,1,3.2,Average,Laptop,3.0,Yes,High
+S0478,Student_478,Other,25,Undergraduate,UK,No,3,Grammarly,Reading/Writing,97.93,D,83.93,5,-2.11,Average,Laptop,30.0,No,Low
+S0479,Student_479,Other,23,High School,Australia,Yes,16,Other,Visual,67.15,F,87.42,3,2.09,Poor,Tablet,33.0,Yes,High
+S0480,Student_480,Other,21,Postgraduate,India,Yes,1,Other,Visual,59.2,D,83.86,5,10.01,Poor,Laptop,40.0,Yes,Moderate
+S0481,Student_481,Female,20,Undergraduate,Canada,Yes,5,Duolingo,Reading/Writing,71.2,D,92.79,5,2.8,Good,Tablet,22.0,No,Low
+S0482,Student_482,Male,25,Postgraduate,Australia,Yes,7,Grammarly,Auditory,70.95,B,73.1,2,19.4,Good,Tablet,28.0,Yes,High
+S0483,Student_483,Female,22,Undergraduate,Australia,No,16,Grammarly,Reading/Writing,87.61,F,85.8,4,6.1,Poor,Laptop,29.0,No,Moderate
+S0484,Student_484,Other,23,Postgraduate,Canada,Yes,1,Duolingo,Visual,68.25,C,62.46,2,8.85,Average,Smartphone,30.0,No,Moderate
+S0485,Student_485,Other,15,Postgraduate,UK,No,12,Khan Academy AI,Auditory,70.03,B,68.7,3,2.26,Average,Tablet,28.0,Yes,Moderate
+S0486,Student_486,Other,24,Undergraduate,USA,Yes,2,Duolingo,Kinesthetic,72.54,A,65.56,1,16.38,Poor,Laptop,27.0,No,Low
+S0487,Student_487,Female,16,High School,USA,Yes,14,ChatGPT,Visual,78.57,B,83.23,2,-0.28,Average,Laptop,24.0,Yes,High
+S0488,Student_488,Other,18,Undergraduate,Canada,Yes,9,Other,Kinesthetic,98.96,D,90.2,1,-3.26,Good,Tablet,32.0,No,High
+S0489,Student_489,Female,25,Undergraduate,UK,Yes,9,Other,Reading/Writing,84.3,B,92.39,2,16.03,Poor,Tablet,21.0,No,High
+S0490,Student_490,Female,25,Postgraduate,UK,Yes,10,Other,Kinesthetic,90.71,C,90.28,4,6.89,Average,Tablet,18.0,No,Moderate
+S0491,Student_491,Male,19,,Egypt,Yes,2,Duolingo,Kinesthetic,86.04,F,86.44,4,11.98,Poor,Tablet,25.0,No,Low
+S0492,Student_492,Male,18,Postgraduate,Egypt,Yes,17,Duolingo,Auditory,90.2,A,78.12,2,-0.52,Good,Tablet,2.0,Yes,Low
+S0493,Student_493,Female,16,High School,India,No,14,Grammarly,Auditory,77.77,D,71.66,2,19.97,Poor,Desktop,12.0,Yes,High
+S0494,Student_494,Male,21,High School,Egypt,Yes,0,Khan Academy AI,Kinesthetic,92.82,D,84.62,1,7.29,Poor,Laptop,29.0,Yes,High
+S0495,Student_495,Female,16,Undergraduate,UK,Yes,11,Duolingo,Auditory,59.8,F,77.89,1,-2.37,Poor,Laptop,15.0,Yes,Moderate
+S0496,Student_496,Other,25,Postgraduate,Australia,No,6,Grammarly,Visual,90.0,B,68.23,3,5.95,Average,Desktop,17.0,No,Moderate
+S0497,Student_497,Female,16,Undergraduate,Australia,Yes,9,Grammarly,Visual,86.93,A,95.1,3,11.46,Good,Smartphone,5.0,No,High
+S0498,Student_498,Male,22,High School,Egypt,No,18,Grammarly,Reading/Writing,73.65,B,71.99,2,-2.87,Good,Tablet,23.0,No,Moderate
+S0499,Student_499,Female,17,Postgraduate,India,No,9,Grammarly,Reading/Writing,50.49,F,91.77,4,-1.42,Average,Desktop,6.0,No,Moderate
+S0500,Student_500,Male,19,,USA,No,19,Khan Academy AI,Kinesthetic,71.08,B,87.18,3,5.02,Good,Tablet,19.0,No,Low
